@@ -22,7 +22,7 @@ version: 1.2.5+36
 
 
 environment:
-    sdk: ^3.13.5
+    sdk: ^3.14.3
 
 # Dependencies specify other packages that your package needs in order to work.
 # To automatically upgrade your package dependencies to the latest versions
@@ -45,20 +45,20 @@ dependencies:
     collection: ^1.19.1
     connectivity_plus: ^7.3.2
     flutter_colorpicker: ^1.1.0
-    dart_jsonwebtoken: ^3.4.1
+    dart_jsonwebtoken: ^3.4.2
     restart_app: ^1.10.2
-    material_ui: ^1.8.0
-    cupertino_ui: ^1.1.4
+    material_ui: ^1.14.0
+    cupertino_ui: ^1.1.8
 
 dependency_overrides:
   flutter_inappwebview_linux: # Needed because flutter_inappwebview seems unmaintained rn and is broken.
     git:
       url: https://github.com/dariyooo/flutter_inappwebview.git
-      ref: fix/linux-wpe-254-reduced-motion
+      ref: master
       path: flutter_inappwebview_linux
 
 dev_dependencies:
-    build_runner: ^2.17.1
+    build_runner: ^2.17.2
     json_serializable: ^6.15.2
     flutter_launcher_icons: ^0.14.4
     flutter_test:
@@ -70,7 +70,7 @@ dev_dependencies:
     # package. See that file for information about deactivating specific lint
     # rules and activating additional ones.
     flutter_lints: ^6.0.0
-    golden_screenshot: ^12.1.1
+    golden_screenshot: ^12.2.0
     shared_preferences_platform_interface: ^2.4.2
     yaml: ^3.1.4
 
